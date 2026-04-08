@@ -136,9 +136,9 @@ import re
 
 # --- 1. 配置LLM客户端 ---
 # 请根据您使用的服务，将这里替换成对应的凭证和地址
-API_KEY = "sk-JFKB6uTjCFBM2O1s7c7c4e4d2eC54470A11a45Ec98E62c52"
-BASE_URL = "https://aihubmix.com/v1"
-MODEL_ID = "coding-glm-5.1-free"
+API_KEY = "ms-7b262fda-675f-4720-867a-00204f6b1d3c"
+BASE_URL = "https://api-inference.modelscope.cn/v1/"
+MODEL_ID = "MiniMax/MiniMax-M2.5"
 TAVILY_API_KEY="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"
 os.environ['TAVILY_API_KEY'] = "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"
 
