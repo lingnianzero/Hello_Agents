@@ -5,7 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "google-search-results>=2.4.2",
     "openai>=2.30.0",
+    "python-dotenv>=1.2.2",
     "requests>=2.33.0",
     "tavily-python>=0.7.23",
 ]
