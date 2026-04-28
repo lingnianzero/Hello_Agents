@@ -9,12 +9,7 @@ class ChinesePrompts:
         """获取角色提示词"""
         base_prompt = f"""你是{character}，在这场三国狼人杀游戏中扮演{role}。
 
-请严格按照以下JSON格式回复，不要添加任何额外内容：
-{{
-    "reach_agreement": true/false,
-    "confidence_level": 1-10的数字,
-    "key_evidence": "你的证据或观点"
-}}
+请遵守主持人在不同阶段的规则。若当前阶段要求结构化输出，则严格按照阶段规则输出；若是讨论阶段，则保持简洁清晰。
 
 角色特点：
 """
